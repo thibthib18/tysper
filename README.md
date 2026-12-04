@@ -1,6 +1,6 @@
 # tysper
 
-Voice-to-keyboard for Linux. Press a hotkey, speak, press again — your words are transcribed via OpenAI's Whisper API and typed into whatever window is focused.
+Voice-to-keyboard for Linux. Press a hotkey, speak, press again — your words are transcribed with Whisper and typed into whatever window is focused. Transcription runs either through the OpenAI Whisper API or fully offline with a [local whisper.cpp server](#local-transcription-whispercpp).
 
 tysper runs as a background daemon with a system tray indicator showing its current state (idle, recording, processing).
 
@@ -194,3 +194,7 @@ tysper is a Python daemon that:
 - **Overwrites clipboard**: The paste-based text injection replaces your current clipboard contents.
 - **Wayland only**: Text injection uses `wl-copy` + `ydotool`, which are Wayland-specific. For X11 sessions, `xdotool type` would work but doesn't handle Unicode well.
 - **Requires network** with the OpenAI backend. The local whisper.cpp backend works offline.
+
+## License
+
+[MIT](LICENSE)
